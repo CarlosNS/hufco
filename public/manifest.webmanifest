@@ -1,0 +1,28 @@
+{
+  "name": "Hufco · cómo se encoge un texto",
+  "short_name": "Hufco",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#14102c",
+  "theme_color": "#14102c",
+  "icons": [
+    {
+      "src": "icono-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "icono-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    },
+    {
+      "src": "icono-recortable.png",
+      "sizes": "480x480",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

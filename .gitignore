@@ -1,0 +1,4 @@
+node_modules/
+dist/
+# Throwaway mock-up of the first phase.
+maqueta/

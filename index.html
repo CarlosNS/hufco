@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Hufco · cómo se encoge un texto</title>
+<meta name="description" content="Escribe una frase y mira, paso a paso, cómo el algoritmo de Huffman la guarda en menos bits sin perder una letra.">
+<meta name="theme-color" content="#14102c">
+<link rel="manifest" href="./manifest.webmanifest">
+<link rel="apple-touch-icon" href="./icono-192.png">
+<link rel="icon" type="image/svg+xml" href="/src/assets/icono.svg">
+<link rel="stylesheet" href="/src/style.css">
+</head>
+<body class="portada">
+<header><div class="ancho">
+  <button class="saltar" id="saltar" data-t="skip">Saltar al contenido</button>
+  <a class="logo" href="#inicio">Hufco</a>
+  <nav aria-label="Secciones" data-t-label="sections"><a href="#inicio" data-t="home">Inicio</a><a href="#leccion-1" data-t="lesson">Lección</a><a href="#archivos" data-t="files">Archivos</a></nav>
+  <button class="idioma" id="idioma" lang="en" data-t="otherLanguage">English</button>
+</div></header>
+<noscript>Esta web necesita JavaScript: todo el cálculo se hace en tu navegador.</noscript>
+
+<main id="vista-inicio">
+  <div class="ancho heroe">
+    <h1 data-t="heading">Cómo se encoge un texto</h1>
+    <p class="lema" data-t="lead">Escribe una frase y mira, paso a paso, cómo el algoritmo de Huffman la guarda en menos bits sin perder una letra.</p>
+    <div class="panel destacado">
+      <label for="texto" data-t="sentence">Tu frase</label>
+      <form class="fila" id="empezar"><input type="text" id="texto" maxlength="60" autocomplete="off" aria-describedby="ayuda"><button class="boton" data-t="start">Comprimir</button></form>
+      <p class="nota" id="ayuda" role="status"></p>
+    </div>
+  </div>
+  <div class="banda"><div class="ancho dos">
+    <div>
+      <h2 data-t="usesTitle">Lo usas cada día sin verlo</h2>
+      <ul class="usos">
+        <li><b>ZIP</b><span data-t="zip">Primero busca trozos repetidos y después aplica Huffman a lo que queda.</span></li>
+        <li><b>PNG</b><span data-t="png">Por dentro usa el mismo método que el ZIP, sobre los píxeles.</span></li>
+        <li><b>JPEG</b><span data-t="jpeg">Descarta detalle que apenas se ve y guarda el resto con Huffman.</span></li>
+        <li><b>MP3</b><span data-t="mp3">Hace lo mismo con el sonido: lo último es un código de Huffman.</span></li>
+      </ul>
+    </div>
+    <div>
+      <h2 data-t="storyTitle">De un TFG a esta web</h2>
+      <p data-t="story1">Hufco nació en 2016 como trabajo de fin de grado: un compresor de textos en castellano hecho en Java.</p>
+      <p data-t="story2">Esta versión no quiere ganar a los compresores actuales. Quiere que se entienda la idea que todos llevan dentro.</p>
+      <p><a href="https://github.com/CarlosNS/TFG" target="_blank" rel="noopener" data-t="original">Ver el proyecto original</a></p>
+    </div>
+  </div></div>
+</main>
+
+<main id="vista-leccion" class="ancho" hidden>
+  <nav aria-label="Pasos de la lección" data-t-label="steps"><ol class="pasos" id="pasos"></ol></nav>
+  <div class="leccion">
+    <div class="panel destacado">
+      <div id="explica"></div>
+      <p id="aviso" role="status"></p>
+      <div class="mover"><a class="boton sec" id="atras" href="#inicio"></a><a class="boton" id="sigue" href="#leccion-2"></a></div>
+    </div>
+    <div class="escena" id="escena"></div>
+  </div>
+</main>
+
+<main id="vista-archivos" class="ancho" hidden>
+  <h1 data-t="filesHeading">Prueba con tus archivos</h1>
+  <div id="archivo"></div>
+</main>
+
+<footer><div class="ancho" data-t="footer">Hufco · lo que escribes o abres no sale de tu navegador</div></footer>
+<script type="module" src="/src/main.ts"></script>
+</body>
+</html>
